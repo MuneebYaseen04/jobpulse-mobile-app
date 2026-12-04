@@ -1,0 +1,15 @@
+
+{
+  "expo": {
+    "name": "JobHub",
+    "slug": "jobhub-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.jobhub.mobile",
+      "versionCode": 1,
+      "permissions": []
+    }
+  }
+}
