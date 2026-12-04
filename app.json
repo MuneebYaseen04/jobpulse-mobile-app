@@ -1,13 +1,13 @@
-
 {
   "expo": {
-    "name": "JobHub",
-    "slug": "jobhub-mobile",
+    "name": "JobPulse",
+    "slug": "jobpulse-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
+    "icon": "./src/assets/logo.png",
     "android": {
-      "package": "com.jobhub.mobile",
+      "package": "com.jobpulse.mobile",
       "versionCode": 1,
       "permissions": []
     }
